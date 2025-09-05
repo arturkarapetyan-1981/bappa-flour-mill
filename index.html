@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bappa Flour Mill</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="font-sans text-gray-800 bg-gray-50">
+
+  <!-- nav bar section -->
+  <nav class="flex flex-wrap items-center justify-between px-6 py-4 bg-white shadow-md sticky top-0 z-50">
+    <div class="text-2xl font-bold text-[#c8a876]">Bappa Flour Mill</div>
+
+    <!-- Mobile menu button -->
+    <div class="flex md:hidden">
+      <button id="hamburger" class="focus:outline-none">
+        <img class="hamburger-open block w-8" src="https://img.icons8.com/fluent-systems-regular/2x/menu-squared-2.png" />
+        <img class="hamburger-close hidden w-8" src="https://img.icons8.com/fluent-systems-regular/2x/close-window.png" />
+      </button>
+    </div>
+
+    <!-- nav links -->
+    <div id="mobileMenu" class="hidden w-full md:w-auto md:flex text-right font-medium space-y-4 md:space-y-0 md:space-x-6 mt-4 md:mt-0">
+      <a href="#home" class="block md:inline-block hover:text-[#c8a876] transition">Home</a>
+      <a href="#services" class="block md:inline-block hover:text-[#c8a876] transition">Services</a>
+      <a href="#aboutus" class="block md:inline-block hover:text-[#c8a876] transition">About us</a>
+      <a href="#gallery" class="block md:inline-block hover:text-[#c8a876] transition">Gallery</a>
+      <a href="#contactUs" class="block md:inline-block hover:text-[#c8a876] transition">Visit Us</a>
+    </div>
+
+    <!-- call button -->
+    <div class="hidden md:flex">
+      <a href="tel:+123" class="px-4 py-2 bg-[#c8a876] text-white rounded-lg font-medium hover:bg-[#b08a5a] transition">
+        📞 Call Now
+      </a>
+    </div>
+  </nav>
+
+  <!-- hero section -->
+  <section class="relative w-full h-[80vh] flex items-center justify-center" id="home">
+    <img src="https://image1.jdomni.in/banner/13062021/0A/52/CC/1AF5FC422867D96E06C4B7BD69_1623557926542.png" 
+         alt="Background" class="absolute inset-0 w-full h-full object-cover opacity-70" />
+    <div class="relative text-center px-6 max-w-2xl">
+      <h1 class="text-4xl md:text-6xl font-extrabold text-gray-900 drop-shadow-md">Bappa Flour Mill</h1>
+      <p class="mt-4 text-lg md:text-xl text-gray-700">One stop solution for flour grinding services</p>
+      <a href="#contactUs" class="mt-6 inline-block px-6 py-3 bg-[#c8a876] text-white font-semibold rounded-full shadow hover:bg-[#b08a5a] transition">Contact Us</a>
+    </div>
+  </section>
+
+  <!-- services -->
+  <section class="py-32 px-6 bg-gray-50" id="services">
+    <h2 class="text-3xl md:text-4xl font-bold text-center text-gray-800 mb-12">Our Services</h2>
+    
+    <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+        <!-- Service 1 -->
+        <div class="bg-white rounded-xl shadow hover:shadow-lg transition overflow-hidden">
+        <img src="https://image3.jdomni.in/banner/13062021/42/5C/B1/45AC18B7F8EE562BC3DDB95D34_1623559815667.png?output-format=webp" class="w-full h-56 object-cover" alt="Wheat Flour Grinding"/>
+        <div class="p-6 text-center">
+            <h3 class="text-xl font-semibold text-gray-900">Wheat Flour Grinding</h3>
+            <p class="text-gray-600 mt-2">Fresh, high-quality wheat flour ground with modern machines.</p>
+        </div>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="bg-white rounded-xl shadow hover:shadow-lg transition overflow-hidden">
+        <img src="https://www.digitalfoodecosystem.it/wp-content/uploads/2021/07/filiera-riso-min.png" class="w-full h-56 object-cover" alt="Rice Supply"/>
+        <div class="p-6 text-center">
+            <h3 class="text-xl font-semibold text-gray-900">Rice Supply</h3>
+            <p class="text-gray-600 mt-2">Premium rice delivered directly from trusted farms.</p>
+        </div>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="bg-white rounded-xl shadow hover:shadow-lg transition overflow-hidden">
+        <img src="https://img.freepik.com/free-photo/baking-bread-flour-sack_1232-2370.jpg" class="w-full h-56 object-cover" alt="Custom Flour Mixes"/>
+        <div class="p-6 text-center">
+            <h3 class="text-xl font-semibold text-gray-900">Custom Flour Mixes</h3>
+            <p class="text-gray-600 mt-2">Tailored flour blends crafted for bakeries & households.</p>
+        </div>
+        </div>
+
+        <!-- Service 4 -->
+        <div class="bg-white rounded-xl shadow hover:shadow-lg transition overflow-hidden">
+        <img src="https://img.freepik.com/free-photo/mill-industrial-plant-with-pipes-silos_181624-31929.jpg" class="w-full h-56 object-cover" alt="Industrial Milling"/>
+        <div class="p-6 text-center">
+            <h3 class="text-xl font-semibold text-gray-900">Industrial Milling</h3>
+            <p class="text-gray-600 mt-2">High-capacity milling services for industries & wholesalers.</p>
+        </div>
+        </div>
+
+        <!-- Service 5 -->
+        <div class="bg-white rounded-xl shadow hover:shadow-lg transition overflow-hidden">
+        <img src="https://img.freepik.com/free-photo/farmer-carrying-sack-grains_1150-14522.jpg" class="w-full h-56 object-cover" alt="Grain Storage"/>
+        <div class="p-6 text-center">
+            <h3 class="text-xl font-semibold text-gray-900">Grain Storage</h3>
+            <p class="text-gray-600 mt-2">Safe, clean, and secure storage facilities for all grains.</p>
+        </div>
+        </div>
+
+        <!-- Service 6 -->
+        <div class="bg-white rounded-xl shadow hover:shadow-lg transition overflow-hidden">
+        <img src="https://img.freepik.com/free-photo/truck-unloading-cargo-warehouse_181624-43691.jpg" class="w-full h-56 object-cover" alt="Logistics & Delivery"/>
+        <div class="p-6 text-center">
+            <h3 class="text-xl font-semibold text-gray-900">Logistics & Delivery</h3>
+            <p class="text-gray-600 mt-2">Efficient transportation & on-time delivery of products.</p>
+        </div>
+        </div>
+    </div>
+  </section>
+
+  <!-- about us -->
+  <section class="bg-gray-100 py-32 px-6" id="aboutus">
+    <div class="grid md:grid-cols-2 gap-12 items-center">
+      <div>
+        <h2 class="text-3xl font-bold mb-6">About Us</h2>
+        <p class="text-gray-700 leading-relaxed">
+            We are a trusted name in the grain and milling industry, dedicated to providing 
+            high-quality flour, rice, and grains that meet the everyday needs of households, 
+            bakeries, and large-scale businesses. Our journey began with a simple goal: 
+            to deliver fresh, nutritious, and affordable food products while ensuring modern 
+            standards of safety and sustainability. Over the years, we have grown into a 
+            reliable partner for farmers, suppliers, and customers alike. By combining 
+            traditional values with advanced technology, we guarantee that every grain is 
+            carefully selected, processed, and delivered with consistency and care. Our 
+            state-of-the-art milling facilities allow us to offer not only wheat flour but 
+            also custom flour blends, rice supplies, and industrial-scale solutions tailored 
+            to meet diverse demands. Beyond production, we are committed to supporting 
+            communities by promoting sustainable farming, safe storage practices, and 
+            efficient distribution. With our dedicated team and strong logistics network, we 
+            ensure that our products reach customers on time and in excellent condition.
+            At the heart of our work lies a passion for quality, honesty, and customer 
+            satisfaction. We believe that food is more than just a product—it is a 
+            connection that brings families, communities, and businesses together every 
+            single day.
+        </p>
+      </div>
+      <img src="https://images.unsplash.com/photo-1531973576160-7125cd663d86" class="rounded-xl shadow-lg" />
+    </div>
+  </section>
+
+  <!-- gallery -->
+  <section class="py-32 px-6" id="gallery">
+    <h2 class="text-3xl font-bold text-center mb-10">Gallery</h2>
+    <div class="grid gap-6 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
+      <img src="https://livelytable.com/wp-content/uploads/2022/09/Different-Types-of-Rice.jpg" class="rounded-lg shadow hover:scale-105 transition-transform duration-300" />
+      <img src="https://www.simplyrecipes.com/thmb/lEyfWFvKUiRi2dr1B3YAYu7ZdNE=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/Simply-Recipes-Guide-to-Rice--LEAD-4-380f96ba6772424b849ce2f01bd4e745.jpg" class="rounded-lg shadow hover:scale-105 transition-transform duration-300" />
+      <img src="https://www.foodandwine.com/thmb/OaQ6_dEvpjj9bDQzqpsrQhpMwio=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/guide-to-rice-types-FT-BLOG0521-1-c02ffaceece142c38bf6b65d6fc3eff0.jpg" class="rounded-lg shadow hover:scale-105 transition-transform duration-30" />
+      <img src="https://i0.wp.com/blog.master-jpcuisine.com/wp-content/uploads/2024/09/Different-Types-of-Rice.jpg?fit=1200%2C800" class="rounded-lg shadow hover:scale-105 transition-transform duration-300" />
+    </div>
+  </section>
+
+  <!-- contact -->
+  <section class="bg-white py-32 px-6" id="contactUs">
+    <div class="max-w-3xl mx-auto text-center">
+      <h2 class="text-3xl font-bold mb-4">Visit Our Location</h2>
+      <p class="text-gray-600 mb-8">Let us serve you the best</p>
+    </div>
+    <div class="grid md:grid-cols-2 gap-8">
+      <div class="bg-gray-50 rounded-xl shadow p-6">
+        <h3 class="text-lg font-semibold">Contact</h3>
+        <p class="mt-2 text-gray-600">📞 +91 123456789</p>
+        <p class="mt-4 font-medium">Sale galli, 60 foot road, Latur</p>
+        <p class="mt-2 text-gray-600">🕑 Mon–Sun: 2pm - 9pm</p>
+      </div>
+      <iframe src="https://www.google.com/maps/embed?pb=..." class="w-full h-64 rounded-xl shadow"></iframe>
+    </div>
+  </section>
+
+  <!-- footer -->
+  <footer class="bg-gray-900 text-gray-400 text-sm py-6 text-center">
+    <p>&copy; 2024 Bappa Flour Mill. All Rights Reserved.</p>
+  </footer>
+
+  <!-- script -->
+  <script src="main.js"></script>
+</body>
+</html>
+
